@@ -106,9 +106,3 @@ We can reference values from the bar within the `format` value, either singly as
 ```
 As you can see, after the `format` argument the rest are interpreted as style keywords and are passed into the Text widget.  
 For yours, I'd advise creating styles and just passing in the style or style_prefix (or let the screen do it hierarchically)
-
-### Navigation:
-
-The additional image displayable is explained in [Explain ValueImage](explain_value_image.md)
-
-Back to the main page [Home](README.md)
